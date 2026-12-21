@@ -1,25 +1,11 @@
-CAD-DATEIEN – STAND DER ZWEI PRÄSENTIERTEN ENTWÜRFE
+CAD-DATEIEN – PROTOTYP 1 UND PROTOTYP 2
 
-Prototyp_1_V4: hoher Aufbau mit Federung unter dem Joystick.
-Prototyp_2_V5 und Prototyp_2_V6: zwei kompakte Varianten des zweiten Ansatzes
-mit Deckel und Klemme. V5 hat einen äußeren Klemmsockel; bei V6 liegt die
-Klemme im Gehäuse. Die Varianten sind enthalten, damit beide Entwurfsstände
-nachvollziehbar bleiben.
+Prototyp_1_V4 zeigt den höheren Aufbau mit drei senkrechten Druckfedern.
+Prototyp_2_V5 zeigt die kompaktere Bauform mit einer äußeren Klemme.
+Prototyp_2_V6 zeigt die Variante mit einer Klemme im Gehäuse.
 
-In jedem Ordner liegen:
-- eine bearbeitbare OpenSCAD-Datei (.scad),
-- die dazu benötigte Ausgangsdatei Original_Joystick.stl,
-- der Python-Generator build_cad.py mit parameters.json und
-- die exportierten Druckdateien im Ordner STL.
+Die Ordner enthalten die OpenSCAD-Datei, die Ausgangs-STL und die Druckdateien. Die .scad-Dateien und parameters.json lassen sich für Maßänderungen anpassen.
 
-Die SCAD-Datei kann in OpenSCAD geöffnet und an ihren Parametern bearbeitet
-werden. Original_Joystick.stl muss im selben Ordner bleiben. Die Grundform
-wird aus dieser STL importiert und ist daher selbst nur ein Dreiecksnetz,
-kein vollständig parametrisches CAD-Modell. Die STL-Druckdateien wurden mit
-dem Python-Generator erzeugt; eine vollständige Übereinstimmung der separaten
-OpenSCAD-Fassung mit jedem STL-Export wurde nicht geprüft.
+Im Ordner FreeCAD liegen zu V4, V5 und V6 jeweils eine FreeCAD-Datei (.FCStd) und ein STEP-Export. Die Baugruppen lassen sich in FreeCAD öffnen und als Körper weiterbearbeiten. Die ursprüngliche Joystick-Grundform aus dem übernommenen Projekt lag nur als STL vor. Darum sind ihre Flächen im FreeCAD- und STEP-Modell facettiert; die Umwandlung erzeugt nicht die ursprüngliche Konstruktionshistorie zurück. Für Maßänderungen an den Zusatzteilen sind die OpenSCAD-Quellen die passenden Dateien.
 
-Originaldateien im STEP-, Parasolid- oder Fusion-Format liegen hier nicht vor.
-Auch im CAD-Ordner des übernommenen Originalprojekts war die Grundform nur als
-STL enthalten. Eine nachträgliche Umwandlung einer STL in STEP würde den
-ursprünglichen Konstruktionsverlauf nicht zurückbringen.
+Die STEP-Dateien sind Baugruppenstände aus den bereits vorhandenen Druck-STLs. Sie zeigen den Entwurf und ersetzen keine Prüfung von Passung, Federkraft oder Haltbarkeit. V7 wurde erst nach der Präsentation des zweiten Prototyps erstellt und ist hier nicht enthalten.

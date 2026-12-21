@@ -1,47 +1,18 @@
 SMART JOYSTICK – KURZE DOKUMENTATION
-Stand der 60-%-Präsentation
 
 Ausgangsprojekt
-Ich baue auf dem bestehenden Projekt „Adapted Wireless Wheely Joystick for
-Gaming“ auf. Es erfasst die Bewegung des Joysticks und überträgt Eingaben per
-Bluetooth an einen Computer.
-
-Originalprojekt:
-https://github.com/inclusion-international/Adapted-Wireless-Wheely-Joystick-for-Gaming
+Ich baue auf dem bestehenden Bluetooth-Joystick-Projekt auf. Der Joystick überträgt seine Bewegungen an den Computer. Ich wollte einen Moduswechsel, drahtlose Puck-Taster und eine anpassbare Rohrbefestigung ergänzen.
 
 Mein Eigenanteil
-Ich habe zwei Ansätze für die Erweiterung des Gehäuses ausgearbeitet. Beim
-ersten Entwurf wird das gesamte Gehäuse über gedruckte Federn nach unten
-bewegt. Beim zweiten Entwurf habe ich nach der Rückmeldung zur Aufbauhöhe
-einen kompakteren Deckel und eine anpassbare Rohrklemme vorgesehen. Die
-CAD-Dateien und die Druckdateien der Entwürfe liegen im Ordner 03_CAD.
+Ich habe zwei Gehäuseansätze entworfen. Prototyp 1 bewegt den Joystick über gedruckte senkrechte Federn. Beim zweiten Ansatz habe ich die Höhe reduziert und eine Rohrklemme mit Deckel entworfen. V5 und V6 zeigen zwei Varianten der Klemme. Ich habe außerdem den vorhandenen Joystick-Code erweitert und den Puck-Code samt Einstellprogramm vorbereitet.
 
-Für die Software habe ich das bestehende Joystick-Programm um einen zusätzlichen
-Modus-Taster und die Verarbeitung von Puck-Tastern erweitert. Vorgesehen sind
-Linksklick und Rechtsklick sowie frei einstellbare zusätzliche Tastmuster. Das
-Einstellungsprogramm soll unter macOS und Windows verwendet werden können.
+Bedienung und Code
+Ein zusätzlicher Druck auf den Joystick soll zwischen WASD und Mauszeiger wechseln. Ein kurzer Druck auf den ersten Puck ist als Linksklick vorgesehen; mit einem zweiten Puck ist ein Rechtsklick geplant. Weitere Tastmuster können über das Einstellprogramm gewählt werden. Den XIAO-Code öffnet man in der Arduino IDE über 04_Programmcode/Code/Smart_Joystick/Smart_Joystick.ino. Die zugehörigen .cpp- und .h-Dateien müssen daneben liegen. Für die Einstellungen gibt es eine Startdatei für macOS und eine für Windows.
 
-Verwendung
-Das XIAO verbindet sich per Bluetooth mit dem Computer. Ein kurzer Druck auf
-den zusätzlichen Joystick-Taster soll zwischen WASD und Mauszeiger wechseln.
-Der erste Puck soll beim kurzen Druck einen Linksklick auslösen, der zweite
-einen Rechtsklick. Zusätzliche Funktionen lassen sich über das beiliegende
-Einstellungsprogramm auswählen und auf dem XIAO speichern.
+Bisheriger Stand
+Beide Prototypen wurden gedruckt und bei der Präsentation gezeigt. Die Klemme hielt bei einem ersten privaten Versuch. Dabei habe ich den Rohrdurchmesser und den Testablauf noch nicht notiert.
 
-Zum Laden des Programms wird im Ordner 04_Programmcode/Code/Smart_Joystick die
-Datei Smart_Joystick.ino mit der Arduino IDE geöffnet. Die zugehörigen .cpp-
-und .h-Dateien müssen im selben Ordner bleiben. Die Einstellungsdatei wird am
-Mac über Puck_Einstellungen.command und unter Windows über
-Puck_Einstellungen_Windows.bat gestartet. Für die Einstellung wird das XIAO
-über USB mit dem Computer verbunden.
+Ich habe den Code auf den XIAO geladen, einen Puck verbunden und am Mac einmal erfolgreich einen Linksklick ausgelöst. Der Moduswechsel, ein zweiter Puck, das Einstellprogramm und Windows sind noch nicht praktisch geprüft. Auch die Klemme muss ich noch an gemessenen Rohren testen.
 
-Bisheriger Test und nächste Schritte
-Beide Prototypen wurden gedruckt und bei der Präsentation gezeigt. Die Klemme
-hielt bei einem ersten privaten Test; Rohrdurchmesser und Prüfablauf wurden
-dabei noch nicht dokumentiert. Das XIAO wurde programmiert, ein Puck verbunden
-und ein Linksklick am Mac erfolgreich getestet.
-
-Der zusätzliche Modus-Taster, der zweite Puck, das Einstellungsprogramm und
-die Verwendung unter Windows müssen noch am vollständigen Aufbau geprüft
-werden. Danach sollen der komplette Aufbau an der FH gedruckt, zusammengebaut
-und die Klemme an gemessenen Rohren getestet werden.
+CAD-Dateien
+Die FreeCAD- und STEP-Dateien zeigen die drei gespeicherten CAD-Stände V4, V5 und V6. Die CAD-Dateien und Druck-STLs liegen unter 03_CAD. Die ursprüngliche Joystick-Grundform gab es im übernommenen Projekt nur als STL; sie ist deshalb in FreeCAD und STEP facettiert. Die veränderbaren OpenSCAD-Dateien liegen daneben. Der später erstellte V7-Entwurf ist nicht Teil dieser Abgabe.
