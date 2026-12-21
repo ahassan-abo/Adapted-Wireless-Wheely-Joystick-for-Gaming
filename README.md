@@ -1,3 +1,28 @@
+# Smart Joystick – mein Projekt
+
+Ich erweitere den vorhandenen Bluetooth-Joystick um einen Taster für den Wechsel zwischen WASD und Maussteuerung, zwei Puck-Taster und eine anpassbare Rohrklemme.
+
+## Stand der 60-%-Präsentation
+
+- Zwei Gehäuseentwürfe erstellt und als Prototypen gedruckt.
+- Die Klemme hat bei einem ersten Test gehalten.
+- Ein Puck ist verbunden; der Linksklick am Mac wurde erfolgreich getestet.
+- Moduswechsel, zweiter Puck und Windows müssen noch praktisch geprüft werden.
+
+## Meine Dateien
+
+- [Präsentation](01_Praesentation.pptx)
+- [Kurzdokumentation und Eigenanteil](02_Kurzdokumentation.txt)
+- [CAD-Dateien und STL-Modelle](03_CAD_Entwuerfe_und_STL.zip)
+- [Hinweise zu den CAD-Dateien](03_CAD_Hinweise.txt)
+- [Programmcode](04_Programmcode.zip)
+
+Die OpenSCAD-Dateien der Entwürfe liegen auch einzeln im Hauptordner. Die Grundform wird als STL importiert und ist daher nicht vollständig parametrisch.
+
+---
+
+## Ursprüngliches Projekt
+
 # Adapted Wireless Wheely Joystick for Gaming
 (Fork of Project Custom-Game-Station of ASSIST HEIDI course SS22026)
 
