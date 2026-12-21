@@ -1,0 +1,25 @@
+CAD-DATEIEN – STAND DER ZWEI PRÄSENTIERTEN ENTWÜRFE
+
+Prototyp_1_V4: hoher Aufbau mit Federung unter dem Joystick.
+Prototyp_2_V5 und Prototyp_2_V6: zwei kompakte Varianten des zweiten Ansatzes
+mit Deckel und Klemme. V5 hat einen äußeren Klemmsockel; bei V6 liegt die
+Klemme im Gehäuse. Die Varianten sind enthalten, damit beide Entwurfsstände
+nachvollziehbar bleiben.
+
+In jedem Ordner liegen:
+- eine bearbeitbare OpenSCAD-Datei (.scad),
+- die dazu benötigte Ausgangsdatei Original_Joystick.stl,
+- der Python-Generator build_cad.py mit parameters.json und
+- die exportierten Druckdateien im Ordner STL.
+
+Die SCAD-Datei kann in OpenSCAD geöffnet und an ihren Parametern bearbeitet
+werden. Original_Joystick.stl muss im selben Ordner bleiben. Die Grundform
+wird aus dieser STL importiert und ist daher selbst nur ein Dreiecksnetz,
+kein vollständig parametrisches CAD-Modell. Die STL-Druckdateien wurden mit
+dem Python-Generator erzeugt; eine vollständige Übereinstimmung der separaten
+OpenSCAD-Fassung mit jedem STL-Export wurde nicht geprüft.
+
+Originaldateien im STEP-, Parasolid- oder Fusion-Format liegen hier nicht vor.
+Auch im CAD-Ordner des übernommenen Originalprojekts war die Grundform nur als
+STL enthalten. Eine nachträgliche Umwandlung einer STL in STEP würde den
+ursprünglichen Konstruktionsverlauf nicht zurückbringen.
